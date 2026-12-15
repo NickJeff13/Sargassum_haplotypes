@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg1798"
+   width="2989.3333"
+   height="1631.6549"
+   viewBox="0 0 3038.317 1658.3915"
+   sodipodi:docname="coi.clusteringTree.svg"
+   inkscape:export-filename="coi.clusteringTree.png"
+   inkscape:export-xdpi="200"
+   inkscape:export-ydpi="200"
+   inkscape:version="1.2.1 (9c6d41e410, 2022-07-14)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1802">
+    <rect
+       x="364.2756"
+       y="1305.3209"
+       width="93.598595"
+       height="293.44424"
+       id="rect2159" />
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1818">
+      <path
+         d="M 0,0 H 2248 V 1235 H 0 Z"
+         id="path1816" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1826">
+      <path
+         d="M 0,1235 V 0 h 2248 v 1235 z"
+         id="path1824" />
+    </clipPath>
+  </defs>
+  <sodipodi:namedview
+     id="namedview1800"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="0.39530508"
+     inkscape:cx="-567.91579"
+     inkscape:cy="712.10822"
+     inkscape:window-width="1920"
+     inkscape:window-height="1111"
+     inkscape:window-x="4791"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g1810">
+    <inkscape:page
+       x="0"
+       y="0"
+       id="page1804"
+       width="3038.3169"
+       height="1658.3915" />
+  </sodipodi:namedview>
+  <g
+     id="g1806"
+     inkscape:groupmode="layer"
+     inkscape:label="Page 1"
+     transform="matrix(1.3333333,0,0,-1.3333333,-7.9999998,1642.6302)">
+    <g
+       id="g1808" />
+    <g
+       id="g1810">
+      <g
+         id="g1812">
+        <g
+           id="g1814"
+           clip-path="url(#clipPath1818)">
+          <g
+             id="g1820">
+            <g
+               id="g1822"
+               clip-path="url(#clipPath1826)">
+              <g
+                 id="g1828">
+                <path
+                   d="m 874.27,31 h 205.54"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:bevel;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1830" />
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,952.57,8.5)"
+                   style="font-variant:normal;font-weight:normal;font-size:22px;font-family:Helvetica;-inkscape-font-specification:Helvetica;writing-mode:lr-tb;white-space:pre;inline-size:130.323;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1834"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2691">0.009</tspan></text>
+                <path
+                   d="m 25.23,1081.16 v 0 23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1836" />
+                <path
+                   d="m 25.23,1034.88 v 0 34.71"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1838" />
+                <path
+                   d="m 43.5,1173.72 v 0 23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1840" />
+                <path
+                   d="m 25.23,525.8 v 0 66.53"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1842" />
+                <path
+                   d="M 33.45,641.5 H 28.43 V 606.79"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1844" />
+                <path
+                   d="m 25.23,433.24 v 0 51.34"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1846" />
+                <path
+                   d="m 25.23,173.64 v 0 -55.32"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1848" />
+                <path
+                   d="M 43.5,1196.86 H 25.23 v -63.64"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1850" />
+                <path
+                   d="m 37.56,201.84 v 0 52.07"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1852" />
+                <path
+                   d="M 1402.0675,268.41627 H 53.83021 V 305.97"
+                   style="fill:none;stroke:#000000;stroke-width:3.12042;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1854" />
+                <path
+                   d="M 29.34,320.43 H 25.23 V 238"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1856" />
+                <path
+                   d="m 25.23,1001.62 v 0 -96.18"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1858" />
+                <path
+                   d="m 25.23,479.52 v 0 56.4"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1860" />
+                <path
+                   d="M 53.77,305.97 H 37.56 v -52.06"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1862" />
+                <path
+                   d="m 25.23,757.2 v 0 52.07"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1864" />
+                <path
+                   d="m 25.23,238 v 0 -64.36"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1866" />
+                <path
+                   d="m 25.23,988.6 v 0 72.31"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1868" />
+                <path
+                   d="m 25.23,118.32 v 0 384.46"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1870" />
+                <path
+                   d="m 25.23,658.85 v 0 -66.52"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1872" />
+                <path
+                   d="m 25.23,1060.91 v 0 -59.29"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1874" />
+                <path
+                   d="m 25.23,809.27 v 0 96.17"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1876" />
+                <path
+                   d="m 25.23,109.28 v 0 64.36"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1878" />
+                <path
+                   d="m 25.23,535.92 v 0 -51.34"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1880" />
+                <path
+                   d="m 33.45,664.64 v 0 -23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1882" />
+                <path
+                   d="m 53.77,340.68 v 0 -34.71"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1884" />
+                <path
+                   d="m 25.23,592.33 v 0 -56.41"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1886" />
+                <path
+                   d="m 25.23,942.32 v 0 59.3"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1888" />
+                <path
+                   d="m 25.23,861.33 v 0 -52.06"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1890" />
+                <path
+                   d="m 25.23,484.58 v 0 18.2"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1892" />
+                <path
+                   d="m 25.23,63 v 0 55.32"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1894" />
+                <path
+                   d="M 116.58,710.92 H 25.23 v -52.07"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1896" />
+                <path
+                   d="m 25.23,1127.44 v 0 -23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1898" />
+                <path
+                   d="m 33.45,618.36 v 0 23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1900" />
+                <path
+                   d="m 25.23,1069.59 v 0 63.63"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1902" />
+                <path
+                   d="M 6,502.78 H 25.23"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1904" />
+                <path
+                   d="m 25.23,1133.22 v 0 -72.31"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1906" />
+                <path
+                   d="M 54.92,1220 H 43.5 v -23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1908" />
+                <path
+                   d="m 25.23,1104.3 v 0 -34.71"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1910" />
+                <path
+                   d="m 28.43,572.08 v 0 34.71"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1912" />
+                <path
+                   d="m 28.43,606.79 h -3.2 v 52.06"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1914" />
+                <path
+                   d="m 25.23,896.04 v 0 -34.71"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1916" />
+                <path
+                   d="m 1948.08,243.38042 h -546.0125 v 25.03585"
+                   style="fill:none;stroke:#000000;stroke-width:3.12042;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1918" />
+                <path
+                   d="m 25.23,849.76 v 0 -23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1920" />
+                <path
+                   d="m 37.56,253.91 h -8.22 v 66.52"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1922" />
+                <path
+                   d="m 25.23,803.48 v 0 23.14"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1924" />
+                <path
+                   d="m 1769.5062,293.45207 h -367.4387 v -25.0358"
+                   style="fill:none;stroke:#000000;stroke-width:3.12042;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1926" />
+                <path
+                   d="m 25.23,155.56 v 0 82.44"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1928" />
+                <path
+                   d="m 25.23,826.62 v 0 34.71"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1930" />
+                <path
+                   d="m 29.34,386.96 v 0 -66.53"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1932" />
+                <path
+                   d="m 25.23,905.44 v 0 -402.66"
+                   style="fill:none;stroke:#000000;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+                   id="path1934" />
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,1077.16)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:658.691;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1938"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2693">NC_024614.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,43.45,660.64)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:561.108;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1942"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2695">KC782873.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,1030.88)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:621.333;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1946"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2697">KJ938301.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,53.5,1169.72)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:541.262;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1950"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2699">AB776657.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,521.8)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:494.436;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1954"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2701">OR051681.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,63.77,336.68)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:525.709;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1958"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2703">KY047205.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,429.24)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:561.757;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1962"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2705">KY047217.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,938.32)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:573.14;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1966"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2707">KY047215.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,59)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:546.579;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1970"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2709">KY047214.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,47.56,197.84)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:474.482;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1974"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2711">KY047206.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,126.58,706.92)"
+                   style="font-variant:normal;font-weight:bold;font-size:28px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:565.456;fill:#df392e;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1978"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2713">Sargassum_muticum_HalifaxHarbour</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,1123.44)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:578.046;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1982"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2715">JQ807786.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,43.45,614.36)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:538.34;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1986"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2717">KC782903.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,475.52)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:493.455;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1990"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2719">KY047213.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,64.92,1214.5)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:480.174;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1994"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2721">KY047211.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,38.43,568.08)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:526.268;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text1998"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2723">EU681423.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,753.2)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:556.065;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2002"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2725">KY047216.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,984.6)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:584.524;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2006"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2727">KY047210.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,892.04)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:546.579;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2010"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2729">KY047212.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,1958.08,244.12)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:270.829;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2014"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2731">JX560108_Sargassum_</tspan><tspan
+                     x="0"
+                     y="30.277821"
+                     id="tspan2733">horridum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,845.76)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:669.734;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2018"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2735">MW682830.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,799.48)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:627.936;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2022"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2737">PP735959.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,1779.5,290.4)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:415.493;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2026"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2739">MT470904.1_Sargassum_fluitans</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,151.56)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:463.099;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2030"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2741">KY047208.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,39.34,382.96)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:472.585;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2034"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2743">KY047207.1_Sargassum_muticum</tspan></text>
+                <text
+                   xml:space="preserve"
+                   transform="matrix(1,0,0,-1,35.23,105.28)"
+                   style="font-variant:normal;font-weight:bold;font-size:24px;font-family:Helvetica;-inkscape-font-specification:Helvetica-Bold;writing-mode:lr-tb;white-space:pre;inline-size:576.935;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:none"
+                   id="text2038"><tspan
+                     x="0"
+                     y="0"
+                     id="tspan2745">KY047209.1_Sargassum_muticum</tspan></text>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.75000002,0,0,-0.75000002,0,1235.0001)"
+       id="text2157"
+       style="font-size:37.3333px;font-family:Helvetica;-inkscape-font-specification:Helvetica;white-space:pre;shape-inside:url(#rect2159);fill:#000000;stroke:#000000;stroke-width:1.5" />
+  </g>
+</svg>
